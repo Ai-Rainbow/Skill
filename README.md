@@ -2,7 +2,9 @@
 
 把 Agent 的工作状态显示在 RGB 键盘上。多个任务同时运行时，最后一个任务结束后才恢复空闲灯效。
 
-[下载宣传视频（MP4）](https://github.com/Ai-Rainbow/keyboard/releases/download/v0.1.0/rgb-keyboard-demo.mp4)
+https://github.com/user-attachments/assets/ce0080ed-fc03-4a64-b614-fdc3b1dd35b1
+
+[下载原画质 MP4](https://github.com/Ai-Rainbow/keyboard/releases/download/v0.1.0/rgb-keyboard-demo.mp4)
 
 [查键盘](#键盘能接吗) · [安装和试灯](#安装和试灯) · [交给 Agent 检查](#备选方案) · [反馈兼容性](#反馈兼容性)
 
