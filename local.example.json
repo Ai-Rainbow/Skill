@@ -1,0 +1,8 @@
+{
+  "backend": "openrgb",
+  "openrgb": {
+    "name": "",
+    "port": 6742,
+    "workColor": "00CFFF"
+  }
+}

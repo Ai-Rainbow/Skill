@@ -1,0 +1,9 @@
+{
+  "name": "rgb-keyboard-runtime",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "openrgb-sdk": "0.6.0"
+  }
+}
+
