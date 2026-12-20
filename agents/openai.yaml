@@ -1,0 +1,5 @@
+interface:
+  display_name: "AI Rainbow"
+  short_description: "用 RGB 键盘灯效显示 AI Agent 任务的运行和完成状态"
+  icon_small: "./assets/ai-rainbow.png"
+  icon_large: "./assets/ai-rainbow.png"

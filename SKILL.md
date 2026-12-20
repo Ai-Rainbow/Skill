@@ -3,7 +3,9 @@ name: rgb-keyboard
 description: 查看或控制兼容 RGB 键盘的灯效，检查 Agent 工作灯联动，接入 Codex、Claude Code、OpenCode、Hermes、WorkBuddy 或豆包任务模式。用户要求任务亮灯、结束熄灯、打字反应或音乐律动时使用。
 ---
 
-# RGB 键盘
+<img src="assets/ai-rainbow.png" width="72" height="72" alt="AI Rainbow" />
+
+# AI Rainbow
 
 先运行 `node scripts/light.cjs status` 读配置、活动会话数和设备状态。使用相对于本 Skill 目录的脚本路径。使用 VGN 后端时，可用 `local.json` 的 `vgnDirectory` 中已有的 `node.exe`。
 

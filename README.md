@@ -1,10 +1,10 @@
-# RGB Keyboard Skill
+# AI Rainbow Skill
 
 把 Agent 的工作状态显示在 RGB 键盘上。多个任务同时运行时，最后一个任务结束后才恢复空闲灯效。
 
-https://github.com/user-attachments/assets/ce0080ed-fc03-4a64-b614-fdc3b1dd35b1
+https://github.com/user-attachments/assets/1354e4f8-0c25-452b-a2de-b49e6248737b
 
-[下载原画质 MP4](https://github.com/Ai-Rainbow/keyboard/releases/download/v0.1.0/rgb-keyboard-demo.mp4)
+[下载原画质 MP4](https://github.com/Ai-Rainbow/AI-Rainbow/releases/download/v0.1.0/ai-rainbow-demo.mp4)
 
 [查键盘](#键盘能接吗) · [安装和试灯](#安装和试灯) · [交给 Agent 检查](#备选方案) · [反馈兼容性](#反馈兼容性)
 
@@ -93,7 +93,7 @@ mindmap
 <details>
 <summary>在 Codex 或 Hermes 对话里调用 Skill</summary>
 
-将克隆或解压得到的仓库目录复制到对应路径。安装时目录名用 `rgb-keyboard`，保留 `SKILL.md`、`scripts` 和 `references`。
+将克隆或解压得到的仓库目录复制到对应路径。安装时目录名用 `rgb-keyboard`，保留 `SKILL.md`、`scripts`、`references`、`agents` 和 `assets`。
 
 | 客户端 | Skill 目录 |
 | --- | --- |
