@@ -4,7 +4,7 @@
 
 https://github.com/user-attachments/assets/1354e4f8-0c25-452b-a2de-b49e6248737b
 
-[下载原画质 MP4](https://github.com/Ai-Rainbow/AI-Rainbow/releases/download/v0.1.0/ai-rainbow-demo.mp4)
+[下载原画质 MP4](https://github.com/AI-Rainbow/Skill/releases/download/v0.1.0/ai-rainbow-demo.mp4)
 
 [查键盘](#键盘能接吗) · [安装和试灯](#安装和试灯) · [交给 Agent 检查](#备选方案) · [反馈兼容性](#反馈兼容性)
 
