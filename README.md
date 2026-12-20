@@ -8,34 +8,10 @@ https://github.com/user-attachments/assets/1354e4f8-0c25-452b-a2de-b49e6248737b
 
 [查键盘](#键盘能接吗) · [安装和试灯](#安装和试灯) · [交给 Agent 检查](#备选方案) · [反馈兼容性](#反馈兼容性)
 
-```mermaid
----
-config:
-  theme: base
-  themeVariables:
-    git0: '#263B51'
-    gitBranchLabel0: '#FFFFFF'
-    cScale1: '#C4E1D9'
-    cScale2: '#DED2EE'
-    cScale3: '#456787'
-    cScaleInv1: '#8CB9AC'
-    cScaleInv2: '#B4A1CE'
-    cScaleInv3: '#365470'
-    cScaleLabel1: '#25463F'
-    cScaleLabel2: '#403357'
-    cScaleLabel3: '#FFFFFF'
----
-mindmap
-  root((键盘灯光联动))
-    任务灯
-      开始任务亮灯
-      结束任务恢复空闲
-    键盘接入
-      OpenRGB Direct
-      VGN V98 Pro
-    找不到型号
-      复制提示词给 Agent
-```
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/ai-rainbow-map-mobile.webp">
+  <img src="./assets/ai-rainbow-map.webp" width="100%" alt="AI Rainbow 键盘灯光联动。任务开始时点亮键盘，所有任务结束后恢复空闲灯效。通过 OpenRGB Direct 模式或 VGN V98 Pro 本地控制程序接入。找不到型号时，复制下方提示词，让 Agent 检查型号和灯光接口。">
+</picture>
 
 ## 键盘能接吗
 
